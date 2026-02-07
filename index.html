@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applied. Interviewed. Ghosted.</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+            color: #1a1a2e;
+            background: #fafafa;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 640px;
+            margin: 0 auto;
+            padding: 60px 24px 80px;
+        }
+
+        .headline {
+            font-size: 2.8rem;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 16px;
+            letter-spacing: -0.02em;
+        }
+
+        .headline .ghosted {
+            color: #e63946;
+        }
+
+        .subhead {
+            font-size: 1.25rem;
+            color: #555;
+            margin-bottom: 48px;
+            max-width: 520px;
+        }
+
+        .problem {
+            background: #fff;
+            border-left: 4px solid #e63946;
+            padding: 24px 28px;
+            margin-bottom: 48px;
+            border-radius: 0 8px 8px 0;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+        }
+
+        .problem p {
+            font-size: 1rem;
+            color: #444;
+        }
+
+        .problem strong {
+            color: #1a1a2e;
+        }
+
+        .features {
+            margin-bottom: 48px;
+        }
+
+        .features h2 {
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #999;
+            margin-bottom: 20px;
+        }
+
+        .feature {
+            margin-bottom: 20px;
+            padding-left: 20px;
+            border-left: 2px solid #e0e0e0;
+        }
+
+        .feature h3 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .feature p {
+            font-size: 0.95rem;
+            color: #666;
+        }
+
+        .cta-section {
+            background: #1a1a2e;
+            color: #fff;
+            padding: 36px 32px;
+            border-radius: 12px;
+        }
+
+        .cta-section h2 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .cta-section .cta-sub {
+            font-size: 0.95rem;
+            color: #aab;
+            margin-bottom: 24px;
+        }
+
+        .form-group {
+            margin-bottom: 12px;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 14px 16px;
+            font-size: 1rem;
+            border: 2px solid #333;
+            border-radius: 8px;
+            background: #16162a;
+            color: #fff;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .form-group input::placeholder {
+            color: #666;
+        }
+
+        .form-group input:focus {
+            border-color: #e63946;
+        }
+
+        .form-group .optional {
+            font-size: 0.8rem;
+            color: #666;
+            margin-top: 4px;
+        }
+
+        button[type="submit"] {
+            width: 100%;
+            padding: 14px;
+            font-size: 1.05rem;
+            font-weight: 700;
+            background: #e63946;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 8px;
+            transition: background 0.2s;
+        }
+
+        button[type="submit"]:hover {
+            background: #c1313d;
+        }
+
+        .footer {
+            margin-top: 48px;
+            font-size: 0.85rem;
+            color: #aaa;
+            text-align: center;
+        }
+
+        .stat-row {
+            display: flex;
+            gap: 24px;
+            margin-bottom: 48px;
+        }
+
+        .stat {
+            flex: 1;
+            text-align: center;
+            padding: 16px;
+        }
+
+        .stat .number {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #e63946;
+        }
+
+        .stat .label {
+            font-size: 0.85rem;
+            color: #888;
+            margin-top: 4px;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 40px 20px 60px;
+            }
+
+            .headline {
+                font-size: 2.2rem;
+            }
+
+            .subhead {
+                font-size: 1.1rem;
+            }
+
+            .stat-row {
+                gap: 12px;
+            }
+
+            .stat .number {
+                font-size: 1.6rem;
+            }
+
+            .cta-section {
+                padding: 28px 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="headline">Applied. Interviewed.<br><span class="ghosted">Ghosted.</span></h1>
+        <p class="subhead">You deserve to know which companies respect your time &mdash; before you invest hours applying.</p>
+
+        <div class="stat-row">
+            <div class="stat">
+                <div class="number">75%</div>
+                <div class="label">of applications get zero response</div>
+            </div>
+            <div class="stat">
+                <div class="number">61%</div>
+                <div class="label">ghosted after interviews</div>
+            </div>
+            <div class="stat">
+                <div class="number">80%</div>
+                <div class="label">of hiring managers admit to it</div>
+            </div>
+        </div>
+
+        <div class="problem">
+            <p>You spend hours prepping, interviewing, and following up &mdash; then hear <strong>nothing</strong>. No rejection. No update. Just silence. There&rsquo;s no accountability because there&rsquo;s no record.</p>
+        </div>
+
+        <div class="features">
+            <h2>What we're building</h2>
+
+            <div class="feature">
+                <h3>Search before you apply</h3>
+                <p>See a company's response track record from real candidate reports.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Report when they ghost you</h3>
+                <p>Takes 30 seconds. Helps the next person make a better decision.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Hold companies accountable</h3>
+                <p>With anti-ghosting laws now passing in multiple states, transparency isn&rsquo;t optional anymore.</p>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <h2>Get early access</h2>
+            <p class="cta-sub">Already been ghosted? Tell us which company. We&rsquo;re building the database now.</p>
+
+            <!-- TODO: Replace YOUR_FORM_ID with your Formspree form ID -->
+            <!-- Sign up free at https://formspree.io, create a form, get the ID -->
+            <form action="https://formspree.io/f/meelqaga" method="POST">
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="Your email" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" name="company" placeholder="Company that ghosted you">
+                    <div class="optional">Optional &mdash; but it helps us build the database</div>
+                </div>
+                <input type="hidden" name="_subject" value="New ghosted signup">
+                <button type="submit">Sign up for early access</button>
+            </form>
+        </div>
+
+        <p class="footer">We&rsquo;re building this because we&rsquo;ve been ghosted too.</p>
+    </div>
+</body>
+</html>
